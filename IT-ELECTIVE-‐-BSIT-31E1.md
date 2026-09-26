@@ -1,10 +1,10 @@
-# Setup & Overview
+# I. Setup & Overview
 ## Overview of SSO system
 ## System diagram and flow
 ## Claims structure with example payload
 ## All error messages and responses
 ---
-# Integration Guides
+# II. Integration Guides
 ## ASP.NET Core MVC client guide with full code examples:
 ### Program.cs configuration (CookieAuthenticationScheme)
 ### AccountController.cs (SsoLogin, Callback, Logout actions)
@@ -15,6 +15,6 @@
 ## React client guide
 ## Node.js/Express client guide
 ---
-# Code Examples 
+# III. Code Examples 
 ---
-# Reference
+# IV. Reference
