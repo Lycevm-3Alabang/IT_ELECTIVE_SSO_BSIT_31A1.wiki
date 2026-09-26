@@ -1,19 +1,19 @@
 # I. Setup & Overview
-## Overview of SSO system
-## System diagram and flow
-## Claims structure with example payload
-## All error messages and responses
+## A. Overview of SSO system
+## B. System diagram and flow
+## C. Claims structure with example payload
+## D. All error messages and responses
 ---
 # II. Integration Guides
-## ASP.NET Core MVC client guide with full code examples:
-### Program.cs configuration (CookieAuthenticationScheme)
-### AccountController.cs (SsoLogin, Callback, Logout actions)
-### DashboardController.cs example (reading claims)
-### appsettings.json configuration
-### Flow diagram
-## PHP client guide
-## React client guide
-## Node.js/Express client guide
+## A. ASP.NET Core MVC client guide with full code examples:
+### 1. Program.cs configuration (CookieAuthenticationScheme)
+### 2. AccountController.cs (SsoLogin, Callback, Logout actions)
+### 3. DashboardController.cs example (reading claims)
+### 4. Appsettings.json configuration
+### 5. Flow diagram
+## B. PHP client guide
+## C. React client guide
+## D. Node.js/Express client guide
 ---
 # III. Code Examples 
 ---
