@@ -108,20 +108,18 @@ After successful login, the Gateway redirects the user to:
 ---
 
 ## Documentation
-More detailed documentation is available for developers who want to integrate
-their applications with the SSO Gateway.
+More detailed documentation is available for developers who want to integrate their applications with the SSO Gateway.
 
 **General Documentation**
 - [Architecture](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/I.-Setup-&-Overview#b-system-diagram-and-flow)
 - [JWT Claims](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/I.-Setup-&-Overview#c-claims-structure-with-example-payload)
-- JWT Validation
-- Client Configuration
-- User Information and Claims
+- [JWT Validation](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/IV.-Reference#b-jwt-validation-steps)
+- [Client Configuration](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/IV.-Reference#a-client-configuration)
+- [User Information and Claims](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/IV.-Reference#c-user-information-and-claims)
 - [Error Codes](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/I.-Setup-&-Overview#d-all-error-messages-and-responses)
-- Frequently Asked Questions
+- [Frequently Asked Questions](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/IV.-Reference#d-faq)
 
 **Integration Guides**
-The project provides integration guides for:
 - ASP.NET Core MVC
 - PHP
 - React
@@ -130,7 +128,7 @@ Each guide contains configuration instructions and working code examples.
 
 ---
 
-### Important Notes
+## Important Notes
 - Public user registration is disabled.
 - User accounts are created by an administrator.
 - Only registered and active applications can use the SSO Gateway.
