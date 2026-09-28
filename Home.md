@@ -124,7 +124,8 @@ More detailed documentation is available for developers who want to integrate th
 - [React](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#b-react)
 - [Node.js / Express](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#c-nodejs--express)
 - [ASP.NET Core MVC](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#d-aspnet-core-mvc)
-Each guide contains configuration instructions and working code examples.
+
+_Each guide contains configuration instructions and working code examples._
 
 ---
 
