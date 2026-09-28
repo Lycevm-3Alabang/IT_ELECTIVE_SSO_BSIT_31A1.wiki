@@ -1,3 +1,7 @@
+## A. Client Configuration
+## B. JWT Validation Steps
+## C. User Information and Claims
+## D. FAQ
 ## E. Team Members
 
 ### Project Manager
