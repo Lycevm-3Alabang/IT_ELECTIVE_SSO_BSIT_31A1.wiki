@@ -9,7 +9,7 @@ activity through a centralized administrator interface.
 
 ---
 
-## System Overview
+## A. System Overview
 
 The system uses:
 
@@ -27,7 +27,7 @@ levels and redirects the user back to the client application.
 
 ---
 
-## How to Run the SSO Gateway
+## B. How to Run the SSO Gateway
 
 **1. Clone the Repository**
 
@@ -76,7 +76,7 @@ The administrator can use the Admin area to manage:
 
 ---
 
-## Default Administrator Account
+## C. Default Administrator Account
 The system creates a default administrator account during the initial setup.
 
 **Email:**
@@ -87,7 +87,7 @@ The system creates a default administrator account during the initial setup.
 
 ---
 
-## Using the SSO Gateway
+## D. Using the SSO Gateway
 For a client application to use the SSO Gateway:
 1. Register the application in Admin → Apps.
 2. Enter a unique application name.
@@ -107,7 +107,7 @@ After successful login, the Gateway redirects the user to:
 ```
 ---
 
-## Documentation
+## E. Documentation
 More detailed documentation is available for developers who want to integrate their applications with the SSO Gateway.
 
 **General Documentation**
@@ -120,15 +120,15 @@ More detailed documentation is available for developers who want to integrate th
 - [Frequently Asked Questions](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/IV.-Reference#d-faq)
 
 **Integration Guides**
-- ASP.NET Core MVC
-- PHP
-- React
-- Node.js / Express
+- [PHP](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#a-php)
+- [React](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#b-react)
+- [Node.js / Express](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#c-nodejs--express)
+- [ASP.NET Core MVC](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/III.-Code-Examples#d-aspnet-core-mvc)
 Each guide contains configuration instructions and working code examples.
 
 ---
 
-## Important Notes
+## F. Important Notes
 - Public user registration is disabled.
 - User accounts are created by an administrator.
 - Only registered and active applications can use the SSO Gateway.
