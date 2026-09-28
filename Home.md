@@ -29,7 +29,7 @@ levels and redirects the user back to the client application.
 
 ## How to Run the SSO Gateway
 
-### 1. Clone the Repository
+**1. Clone the Repository**
 
 Clone the project repository to your computer.
 
@@ -38,20 +38,20 @@ git clone <repository-url>
 ```
 Then open the project folder.
 
-### 2. Open the Solution
+**2. Open the Solution**
 Open: 
 ```bash
 ITELECTIVE_SSO.slnx
 ```
 using Visual Studio or another compatible IDE.
 
-### 3. Restore Dependencies
+**3. Restore Dependencies**
 From the project directory, run: 
 ```bash
 dotnet restore
 ```
 
-### 4. Run the Gateway
+**4. Run the Gateway**
 Run the Gateway project:
 dotnet run --project Gateway
 
@@ -65,7 +65,7 @@ https://localhost:7281
 ```
 The exact port may depend on the development configuration.
 
-### 5. Open the System
+**5. Open the System**
 Open the Gateway URL in your browser.
 The administrator can use the Admin area to manage:
 - Users
@@ -111,7 +111,7 @@ After successful login, the Gateway redirects the user to:
 More detailed documentation is available for developers who want to integrate
 their applications with the SSO Gateway.
 
-### General Documentation
+**General Documentation**
 - [Architecture](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/I.-Setup-&-Overview#b-system-diagram-and-flow)
 - [JWT Claims](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/I.-Setup-&-Overview#c-claims-structure-with-example-payload)
 - JWT Validation
@@ -120,7 +120,7 @@ their applications with the SSO Gateway.
 - [Error Codes](https://github.com/Lycevm-3Alabang/IT_ELECTIVE_SSO_BSIT_31A1/wiki/I.-Setup-&-Overview#d-all-error-messages-and-responses)
 - Frequently Asked Questions
 
-### Integration Guides
+**Integration Guides**
 The project provides integration guides for:
 - ASP.NET Core MVC
 - PHP
