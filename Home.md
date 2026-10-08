@@ -9,35 +9,7 @@ activity through a centralized administrator interface.
 
 ---
 
-## A. System Overview
-
-The system uses:
-
-- ASP.NET Core MVC
-- ASP.NET Core Identity
-- Entity Framework Core
-- SQLite
-- JSON Web Tokens (JWT)
-- Razor Views
-
-When a user logs in through the SSO Gateway, the system validates the user's
-account and the requesting application. If authentication is successful, the
-Gateway creates a JWT containing the user's information, groups, and access
-levels and redirects the user back to the client application.
-
----
-
-## B. How to Run the SSO Gateway
-
-
----
-
-## C. Default Administrator Account
-
-
----
-
-## D. Using the SSO Gateway
+## A. Using the SSO Gateway
 For a client application to use the SSO Gateway:
 1. Register the application in Admin → Apps.
 2. Enter a unique application name.
