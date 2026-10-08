@@ -29,61 +29,11 @@ levels and redirects the user back to the client application.
 
 ## B. How to Run the SSO Gateway
 
-**1. Clone the Repository**
-
-Clone the project repository to your computer.
-
-```bash
-git clone <repository-url>
-```
-Then open the project folder.
-
-**2. Open the Solution**
-Open: 
-```bash
-ITELECTIVE_SSO.slnx
-```
-using Visual Studio or another compatible IDE.
-
-**3. Restore Dependencies**
-From the project directory, run: 
-```bash
-dotnet restore
-```
-
-**4. Run the Gateway**
-Run the Gateway project:
-dotnet run --project Gateway
-
-The development Gateway can normally be accessed through:
-```bash
-http://localhost:5099
-```
-or
-```bash
-https://localhost:7281
-```
-The exact port may depend on the development configuration.
-
-**5. Open the System**
-Open the Gateway URL in your browser.
-The administrator can use the Admin area to manage:
-- Users
-- Tenant Applications
-- Groups
-- User-Group Assignments
-- Audit Logs
 
 ---
 
 ## C. Default Administrator Account
-The system creates a default administrator account during the initial setup.
 
-**Email:**
-`admin@ssogateway.local`
-
-**Password:**
-`Admin@12345`
 
 ---
 
